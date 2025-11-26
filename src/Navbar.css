@@ -1,0 +1,128 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f6d7b0;
+
+}
+
+.navbar-logo {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 34px;
+  font-weight: bold;
+  margin-left: 30px;
+  color: #5c3b09;
+}
+
+.navbar-links a {
+  margin-left: 20px;
+  margin-right: 25px;
+  text-decoration: none;
+  color: #7b4b1e;
+  font-weight: bolder;
+}
+
+.navbar-links a:hover {
+  color: #c96a1b;
+  transition: 0.3s;
+  
+  
+}
+/* Auth Buttons Container */
+.navbar-auth {
+  margin-right: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+
+.login-btn {
+  padding: 8px 18px;
+  border: 2px solid #7b4b1e;
+  background-color: transparent;
+  color: #7b4b1e;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #c96a1b;
+  border-color: #c96a1b;
+  color: white;
+}
+
+
+.register-btn {
+  padding: 8px 18px;
+  border: none;
+  border: 2px solid #7b4b1e;
+  background-color: transparent;
+  color: #7b4b1e;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+ background-color: #c96a1b;
+  border-color: #c96a1b;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .navbar-logo {
+    font-size: 28px;
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+
+  .navbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: 0;
+  }
+
+  .navbar-links a {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  .navbar-auth {
+    margin-right: 0;
+    margin-top: 10px;
+  }
+
+  .login-btn,
+  .register-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .navbar-logo {
+    font-size: 24px;
+  }
+
+  .navbar-links a {
+    font-size: 14px;
+  }
+
+  .login-btn,
+  .register-btn {
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,46 @@
+.about-section {
+  background-color: white;
+  height: auto;
+  padding: 80px 200px;
+  color: #5c3b09;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-section h1 {
+  font-size: 50px;
+  margin-bottom: 40px;
+  color: #5c3b09;
+  text-align: center;
+}
+
+.about-section p {
+  font-size: 20px;
+  line-height: 1.9;
+  color: #7b4b1e;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 40px 40px;
+  }
+
+  .about-section h1 {
+    font-size: 35px;
+  }
+
+  .about-section p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section {
+    padding: 30px 20px;
+  }
+
+  .about-section h1 {
+    font-size: 28px;
+  }
+}
