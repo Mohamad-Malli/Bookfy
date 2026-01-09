@@ -8,6 +8,8 @@ import Contact from './pages/Contact';
 import Footer from './Components/Footer';
 import Login from './reg/login';
 import Register from './reg/register';
+import Addbook from "./pages/addbook";
+
 
 function App() {
   return (
@@ -15,12 +17,15 @@ function App() {
       <BrowserRouter>
         <NavBar />
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="*" element={<Home />} />
           <Route path="/Shop" element={<Shop />} />
           <Route path="/About" element={<About />} />
           <Route path="/Contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/add-book" element={<Addbook />} />
+
+
         </Routes>
         <Footer />
       </BrowserRouter>

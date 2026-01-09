@@ -1,4 +1,5 @@
 {
+  "homepage": "https://Mohamad-Malli.github.io/Bookfy",
   "name": "bookfy",
   "version": "0.1.0",
   "private": true,
@@ -24,7 +25,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
-  "homepage": "https://Mohamad-Malli.github/Bookfy",
+  
   "eslintConfig": {
     "extends": [
       "react-app",

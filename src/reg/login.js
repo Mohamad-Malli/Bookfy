@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "../styles/logn.css";
 
 function Login() {
@@ -8,16 +9,13 @@ function Login() {
   });
 
   const [error, setError] = useState("");
+  const [message, setMessage] = useState("");
+
+  const navigate = useNavigate();
 
   const handleChange = (e) => {
-    const name = e.target.name;
-    const value = e.target.value;
-
-    if (name === "email") {
-      setFormData({ email: value, password: formData.password });
-    } else if (name === "password") {
-      setFormData({ email: formData.email, password: value });
-    }
+    const { name, value } = e.target;
+    setFormData({ ...formData, [name]: value });
   };
 
   const handleSubmit = (e) => {
@@ -28,8 +26,19 @@ function Login() {
       return;
     }
 
-    setError("");
-    alert("Logged in successfully!");
+    if (formData.email === "test123@gmail.com" && formData.password === "test123") {
+      setError("");
+      setMessage("Logged in successfully!");
+
+      localStorage.setItem("loggedIn", "true");
+
+      setFormData({ email: "", password: "" });
+
+
+    } else {
+      setError("Invalid email or password!");
+      localStorage.setItem("loggedIn", "false");
+    }
   };
 
   return (
@@ -38,12 +47,14 @@ function Login() {
         <h2>Login</h2>
 
         {error && <p className="error-message">{error}</p>}
+        {message && <p className="success-message">{message}</p>}
 
         <form onSubmit={handleSubmit}>
           <input
             type="email"
             name="email"
-            placeholder="Email"
+            placeholder="Enter test123@gmail.com"
+            value={formData.email}
             onChange={handleChange}
             required
           />
@@ -51,7 +62,8 @@ function Login() {
           <input
             type="password"
             name="password"
-            placeholder="Password"
+            placeholder="test123"
+            value={formData.password}
             onChange={handleChange}
             required
           />
